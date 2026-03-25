@@ -1,0 +1,74 @@
+/* Variables para colores corporativos */
+:root {
+    --naranja-bici: #ff6600;
+    --oscuro-footer: #1a1a1a;
+    --gris-fondo: #f8f9fa;
+}
+
+body {
+    background-color: var(--gris-fondo);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar Personalizado */
+.navbar {
+    border-bottom: 3px solid var(--naranja-bici);
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+/* Efecto Hover en las Cards (Tarjetas de productos) */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover; /* Evita que las fotos se deformen */
+    background-color: #eee;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: var(--naranja-bici);
+    border-color: var(--naranja-bici);
+}
+
+.btn-primary:hover {
+    background-color: #e65c00;
+    border-color: #e65c00;
+}
+
+/* Página de Detalle */
+#detalle-img {
+    max-height: 500px;
+    object-fit: contain;
+}
+
+/* Footer Estilizado */
+footer {
+    background-color: var(--oscuro-footer);
+    font-size: 0.9rem;
+}
+
+/* Responsive: Ajustes para móviles (<= 420px) */
+@media (max-width: 420px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    .card-img-top {
+        height: 150px;
+    }
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
