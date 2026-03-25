@@ -1,4 +1,4 @@
-# BiciStore - MVP Frontend 🚲
+# BiciStore - MVP Frontend
 
 ## Descripción
 Este es el primer MVP de una tienda de bicicletas desarrollado con HTML5, Bootstrap 5 y JavaScript Vanilla. El sitio es totalmente responsivo y gestiona un carrito de compras persistente.
@@ -16,5 +16,5 @@ Este es el primer MVP de una tienda de bicicletas desarrollado con HTML5, Bootst
 - Simulación de compra y vaciado de carrito.
 
 ## Cómo ejecutar
-1. Clonar el repositorio.
+1. Clonar el repositorio. https://github.com/emivebola8/ecommerce-frontend-bicimov.git
 2. Abrir `index.html` en cualquier navegador moderno.
